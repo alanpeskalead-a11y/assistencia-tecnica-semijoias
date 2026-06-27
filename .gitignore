@@ -1,0 +1,29 @@
+# ==== Dados sensíveis (clientes/fornecedores = PII) ====
+# Os CSVs brutos NÃO devem ir para o GitHub.
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+!data/sample/*.csv
+
+# Saídas geradas
+reports/figures/*
+!reports/figures/.gitkeep
+reports/*.docx
+reports/*.pdf
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.python-version
+
+# Ferramentas / IDE
+.vscode/
+.idea/
+.DS_Store
+.streamlit/secrets.toml

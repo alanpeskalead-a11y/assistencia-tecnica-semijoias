@@ -1,0 +1,19 @@
+# Núcleo de análise de dados
+pandas>=2.2
+numpy>=1.26
+python-dateutil>=2.9
+
+# Visualização
+matplotlib>=3.8
+seaborn>=0.13
+
+# Relatório
+python-docx>=1.1
+openpyxl>=3.1
+
+# App (fase 2)
+streamlit>=1.36
+plotly>=5.22
+
+# Notebook
+jupyterlab>=4.2
